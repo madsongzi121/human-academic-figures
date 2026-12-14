@@ -1,5 +1,7 @@
 ---
 name: word-native-academic-figures
+metadata:
+  version: "0.2.0-beta"
 description: >-
   Create handcrafted-quality, 100% natively editable academic figures (architecture
   diagrams, conceptual models, indicator hierarchies, role-based workflows, multi-sample visual matrices, pure-vector metric dot
